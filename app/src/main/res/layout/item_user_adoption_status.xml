@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="16dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/iv_dog_photo"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:src="@drawable/placeholder_dog"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_dog_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/iv_dog_photo"
+            app:layout_constraintTop_toTopOf="@id/iv_dog_photo"
+            tools:text="Lil" />
+
+        <TextView
+            android:id="@+id/tv_canile_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            app:layout_constraintBottom_toBottomOf="@id/iv_dog_photo"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/iv_dog_photo"
+            app:layout_constraintTop_toBottomOf="@id/tv_dog_name"
+            tools:text="Richiesta adozione a: Canile XYZ" />
+
+        <LinearLayout
+            android:id="@+id/progress_bar_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/iv_dog_photo">
+            <ImageView
+                android:id="@+id/step1_circle"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                tools:src="@drawable/progress_step_active" />
+            <View
+                android:id="@+id/step1_line"
+                android:layout_width="0dp"
+                android:layout_height="2dp"
+                android:layout_weight="1"
+                tools:background="@drawable/progress_line_inactive" />
+            <ImageView
+                android:id="@+id/step2_circle"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                tools:src="@drawable/progress_step_inactive" />
+            <View
+                android:id="@+id/step2_line"
+                android:layout_width="0dp"
+                android:layout_height="2dp"
+                android:layout_weight="1"
+                tools:background="@drawable/progress_line_inactive" />
+            <ImageView
+                android:id="@+id/step3_circle"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                tools:src="@drawable/progress_step_inactive" />
+            <View
+                android:id="@+id/step3_line"
+                android:layout_width="0dp"
+                android:layout_height="2dp"
+                android:layout_weight="1"
+                tools:background="@drawable/progress_line_inactive" />
+            <ImageView
+                android:id="@+id/step4_circle"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                tools:src="@drawable/progress_step_inactive" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_status_description"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:textStyle="italic"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/progress_bar_container"
+            tools:text="Richiesta inviata, in attesa della risposta del canile" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

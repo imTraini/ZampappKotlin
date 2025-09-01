@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tv_status_header"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stato adozione:"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/iv_dog_photo"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_marginTop="12dp"
+            android:src="@drawable/placeholder_dog"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_status_header" />
+
+        <TextView
+            android:id="@+id/tv_dog_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/iv_dog_photo"
+            app:layout_constraintTop_toTopOf="@id/iv_dog_photo"
+            tools:text="Lil" />
+
+        <TextView
+            android:id="@+id/tv_requester_info"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            app:layout_constraintBottom_toBottomOf="@id/iv_dog_photo"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/iv_dog_photo"
+            app:layout_constraintTop_toBottomOf="@id/tv_dog_name"
+            tools:text="Richiesta da: Mario Rossi" />
+
+        <LinearLayout
+            android:id="@+id/progress_bar_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/iv_dog_photo">
+
+            <ImageView
+                android:id="@+id/step1_circle"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/progress_step_inactive" />
+
+            <View
+                android:id="@+id/step1_line"
+                android:layout_width="0dp"
+                android:layout_height="2dp"
+                android:layout_weight="1"
+                android:background="@drawable/progress_line_inactive" />
+
+            <ImageView
+                android:id="@+id/step2_circle"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/progress_step_inactive" />
+
+            <View
+                android:id="@+id/step2_line"
+                android:layout_width="0dp"
+                android:layout_height="2dp"
+                android:layout_weight="1"
+                android:background="@drawable/progress_line_inactive" />
+
+            <ImageView
+                android:id="@+id/step3_circle"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/progress_step_inactive" />
+
+            <View
+                android:id="@+id/step3_line"
+                android:layout_width="0dp"
+                android:layout_height="2dp"
+                android:layout_weight="1"
+                android:background="@drawable/progress_line_inactive" />
+
+            <ImageView
+                android:id="@+id/step4_circle"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/progress_step_inactive" />
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

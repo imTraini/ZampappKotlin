@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".ui.news.AddNewsActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Aggiungi foto di copertina"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <ImageView
+        android:id="@+id/ivNewsImage"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:scaleType="centerCrop"
+        android:background="?attr/colorSurfaceVariant"
+        android:contentDescription="Immagine della news"
+        android:src="@drawable/photo_standard_news" />
+
+    <EditText
+        android:id="@+id/etNewsTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="Titolo della news"
+        android:inputType="textCapSentences"
+        android:autofillHints="" />
+
+    <EditText
+        android:id="@+id/etNewsDescription"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:hint="Descrizione..."
+        android:gravity="top"
+        android:inputType="textMultiLine|textCapSentences"
+        android:autofillHints="" />
+
+    <Button
+        android:id="@+id/btnSaveNews"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Pubblica News" />
+
+</LinearLayout>

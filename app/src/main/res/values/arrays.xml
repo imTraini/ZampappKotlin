@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="taglia_cani_options">
+        <item>Piccola</item>
+        <item>Media</item>
+        <item>Grande</item>
+    </string-array>
+
+    <string-array name="eta_cani_options">
+        <item>Cucciolo (0-1 anno)</item>
+        <item>Giovane (1-5 anni)</item>
+        <item>Adulto (5-10 anni)</item>
+        <item>Anziano (10+ anni)</item>
+    </string-array>
+</resources>
